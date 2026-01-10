@@ -1,15 +1,15 @@
 # Hi, I'm Janhvi 👋
 
-🎓 Computer Science student | 💻 Full-Stack Developer | 🎨 UI/UX Enthusiast  
+🎓 Computer Science student | DevOps | Full-Stack Developer
 🔭 Currently working on: Pyhton Projects  
-🌱 Learning: React, Panda and Python  
-📫 How to reach me: [LinkedIn](https://linkedin.com/in/yourprofile)
+🌱 Learning: Docker,Kubernetes, React, Panda and Python  
+📫 How to reach me: [LinkedIn]([https://www.linkedin.com/in/janhvi-gupta-4ab912335/])
 
 ## 🔧 Skills
-- HTML | CSS | JavaScript
-- Python | C++
+- Docker | Kubernetes
+- Python | C/C++
+- HTML | CSS
 - Git & GitHub
-- Canva, Figma
 
 ## 📌 Projects
 - [To-Do List App](https://github.com/yourusername/todo-list)
