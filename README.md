@@ -1,16 +1,35 @@
-# Hi, I'm Janhvi 👋
+# Hi there, I'm Janhvi Gupta 👋
 
-🎓 Computer Science student | DevOps | Full-Stack Developer
-🔭 Currently working on: Pyhton Projects  
-🌱 Learning: Docker,Kubernetes, React, Panda and Python  
-📫 How to reach me: [LinkedIn]([https://www.linkedin.com/in/janhvi-gupta-4ab912335/])
+🎓 B.Tech Computer Science student at GGSIPU'28
 
-## 🔧 Skills
-- Docker | Kubernetes
-- Python | C/C++
-- HTML | CSS
-- Git & GitHub
+☁️ Aspiring DevOps Engineer passionate about Cloud Computing, Infrastructure Automation, and CI/CD.
 
-## 📌 Projects
-- [To-Do List App](https://github.com/yourusername/todo-list)
-- [Mystery Travel Co. Website](https://github.com/yourusername/mystery-travel-co)
+🌱 Currently learning Linux, Docker, Kubernetes, GitHub Actions, and AWS.
+
+💡 Building cloud-native projects and scalable deployment pipelines.
+
+## 🛠️ Tech Stack
+
+### ☁️ DevOps & Cloud
+Docker • Kubernetes • GitHub Actions • Linux • AWS
+
+### 💻 Programming
+Python • C++ • Bash
+
+### 🌐 Web Development
+HTML • CSS • JavaScript • React
+
+### 🔧 Tools
+Git • GitHub • VS Code
+
+## 🚀 Featured Projects
+
+- CI/CD Pipeline for Kubernetes Deployment
+- Containerized Full-Stack Application
+- Dockerized Microservices Architecture
+- Kubernetes Monitoring with Prometheus & Grafana
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/janhviguptadevops/
+- Email: janhvigupta799@gmail.com
