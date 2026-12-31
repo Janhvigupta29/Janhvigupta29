@@ -1,35 +1,48 @@
-# Hi there, I'm Janhvi Gupta 👋
+# Janhvi Gupta
 
-🎓 B.Tech Computer Science student at GGSIPU'28
+**B.Tech Computer Science Student | Technology & Project Management**
 
-☁️ Aspiring DevOps Engineer passionate about Cloud Computing, Infrastructure Automation, and CI/CD.
+I'm a Computer Science undergraduate interested in the intersection of technology, business, and project execution. I enjoy exploring how technology-driven solutions are developed, managed, and delivered.
 
-🌱 Currently learning Linux, Docker, Kubernetes, GitHub Actions, and AWS.
+My interests include AI automation, cloud technologies, product development, and project coordination. I aim to bridge the gap between technical implementation and business objectives.
 
-💡 Building cloud-native projects and scalable deployment pipelines.
+### Areas of Interest
+- Project & Product Management
+- AI Tools and Workflow Automation
+- Cloud Computing & DevOps
+- Business Analysis & Requirement Gathering
+- Technology-driven Problem Solving
 
-## 🛠️ Tech Stack
+### Technical Skills
 
-### ☁️ DevOps & Cloud
-Docker • Kubernetes • GitHub Actions • Linux • AWS
+**Project & Business Skills:** Project Coordination, Stakeholder Communication, Requirement Gathering, Market Research, Team Collaboration
 
-### 💻 Programming
-Python • C++ • Bash
+**Cloud & DevOps:** Linux, Docker, Kubernetes, GitHub Actions, AWS
 
-### 🌐 Web Development
-HTML • CSS • JavaScript • React
+**Programming & Development:** Python, C++, Bash, HTML, CSS, JavaScript, React
 
-### 🔧 Tools
-Git • GitHub • VS Code
+**AI & Automation:** AI-assisted Development, Prompt Engineering, Workflow Automation
 
-## 🚀 Featured Projects
+**Tools & Platforms:** Git, GitHub, VS Code, WordPress, MySQL, Bolt, Cursor
 
-- CI/CD Pipeline for Kubernetes Deployment
-- Containerized Full-Stack Application
-- Dockerized Microservices Architecture
-- Kubernetes Monitoring with Prometheus & Grafana
+### Featured Projects
+- **CI/CD Pipeline for Kubernetes Deployment** — Automated application deployment using GitHub Actions, Docker, and Kubernetes.
+- **Cloud-Native Microservices Architecture** — Exploring containerization, orchestration, and application monitoring.
+- **Website Development & Deployment** — Developing and deploying websites using web technologies and Linux servers.
+- **AI-Assisted Development Projects** — Building functional prototypes using modern AI-powered development tools.
 
-## 📫 Connect with Me
+### Currently Exploring
+- AI-powered workflow automation
+- Project management methodologies and tools
+- Product development lifecycle
+- Business analysis and technical requirement documentation
+- Cloud infrastructure and deployment practices
 
-- LinkedIn: https://www.linkedin.com/in/janhviguptadevops/
-- Email: janhvigupta799@gmail.com
+### Connect With Me
+
+- LinkedIn: [linkedin.com/in/janhviguptatech](https://www.linkedin.com/in/janhviguptatech/)
+- Email: [janhvigupta799@gmail.com](mailto:janhvigupta799@gmail.com)
+
+---
+
+*Learning, building, and exploring the possibilities of technology.*
